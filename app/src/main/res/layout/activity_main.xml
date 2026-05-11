@@ -70,4 +70,29 @@
         android:layout_height="wrap_content"
         android:text="Show Users"/>
 
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#4CAF50"
+        android:text="Search and Save Prefs" />
+
+    <Button
+        android:id="@+id/btnShowPref"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FF9800"
+        android:text="Show Saved Pref" />
+
+    <TextView
+        android:id="@+id/tvJsonDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:padding="10dp"
+        android:text="JSON output"
+        android:background="#EEEEEE"
+        android:fontFamily="monospace"
+        android:textSize="14sp" />
+
 </LinearLayout>

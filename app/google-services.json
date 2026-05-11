@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511081947453",
+    "project_id": "room-database-a3a00",
+    "storage_bucket": "room-database-a3a00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511081947453:android:79d9b24d0b65b18b682554",
+        "android_client_info": {
+          "package_name": "com.example.roomdatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE422uaSHWuhafrAQ47G26TRfJ9aAa-to"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

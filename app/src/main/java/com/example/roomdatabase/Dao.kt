@@ -14,4 +14,8 @@ interface Dao {
 
     @Query("SELECT * FROM User ORDER BY id ASC")
     fun readAllData(): LiveData<List<User>>
+
+    @Query("SELECT * FROM User")
+    suspend fun getAllUsers(): List<User>
+
 }
