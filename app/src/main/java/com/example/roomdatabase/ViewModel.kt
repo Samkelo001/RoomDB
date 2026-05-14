@@ -3,7 +3,6 @@ package com.example.roomdatabase
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
-import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 
@@ -17,9 +16,7 @@ class ViewModel(application: Application) : AndroidViewModel(application) {
         readAllData = repository.readAllData
     }
 
-    fun addUser (user:User){
-        viewModelScope.launch(Dispatchers.IO) {
-            repository.addUser(user)
-        }
+    suspend fun addUser(user: User): Long {
+        return repository.addUser(user)
     }
 }

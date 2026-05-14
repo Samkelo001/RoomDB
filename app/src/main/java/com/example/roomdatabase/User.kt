@@ -5,10 +5,9 @@ import androidx.room.PrimaryKey
 
 @Entity(tableName = "User")
 data class User (
-    val firstName: String,
-    val lastName: String,
-    val email: String,
+    val firstName: String = "",
+    val lastName: String = "",
+    val email: String = "",
     @PrimaryKey(autoGenerate = true)
     val id: Int = 0
-
 )

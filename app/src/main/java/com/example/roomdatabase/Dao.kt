@@ -10,7 +10,7 @@ import androidx.room.Query
 interface Dao {
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
-    suspend fun addUser(user: User)
+    suspend fun addUser(user: User): Long
 
     @Query("SELECT * FROM User ORDER BY id ASC")
     fun readAllData(): LiveData<List<User>>

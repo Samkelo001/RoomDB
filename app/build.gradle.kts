@@ -9,7 +9,6 @@ kotlin {
     jvmToolchain(11)
 }
 
-
 android {
     compileSdk = 36
     namespace = "com.example.roomdatabase"
